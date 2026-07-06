@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://investinbulgarianrealestate.info/sitemap.txt
